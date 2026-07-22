@@ -1,0 +1,10 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+joblib
+fpdf
+matplotlib
+seaborn
+openpyxl
